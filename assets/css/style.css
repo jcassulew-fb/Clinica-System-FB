@@ -1,1 +1,43 @@
 @import url('https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap');
+
+:root{
+    --mscor:#033ca7;
+    --cor-principal:#077afd;
+    --cor-branca:#ffff;
+    --cor_sombras: rgba(0, 0, 0, .1);
+}
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    outline: none;
+    border: none;
+    text-decoration: none;
+    text-transform: capitalize;
+    font-family: 'Inter', sans-serif;
+    transition: all .2s linear;
+}
+
+html{
+    font-size:61.5%;
+    overflow-x: hidden;
+    scroll-behavior: smooth;
+    scroll-padding-top: 6ren;
+}
+
+header{
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 1.5ren 7%;
+    background-color: var(--cor-branca);
+    width: 100%;
+    box-shadow: 0 .5rem 1rem var(--cor_sombras);
+    z-index: 1000;
+
+}
